@@ -1,0 +1,34 @@
+{
+  "amf": {
+    "in": "ffmpeg"
+  },
+  "ffmpeg": {
+    "asmAtLeast": 60,
+    "atLeast": 1170
+  },
+  "ffprobe": {
+    "asmAtLeast": 56,
+    "atLeast": 977
+  },
+  "libvpl": {
+    "atLeast": 833
+  },
+  "nv-codec-headers": {
+    "in": "ffmpeg"
+  },
+  "x264": {
+    "asmAtLeast": 13,
+    "atLeast": 369
+  },
+  "x265": {
+    "asmAtLeast": 18,
+    "atLeast": 881
+  },
+  "x265-10bit": {
+    "asmAtLeast": 18,
+    "atLeast": 881
+  },
+  "zlib": {
+    "atLeast": 67
+  }
+}
