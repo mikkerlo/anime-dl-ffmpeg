@@ -1,0 +1,77 @@
+{
+  "/opt/toolchain": {
+    "from": "/opt/toolchain/LICENSE.TXT",
+    "licence": "Apache-2.0 WITH LLVM-exception",
+    "says": "LLVM Exceptions to the Apache 2.0 License"
+  },
+  "/opt/toolchain/x86_64-w64-mingw32": {
+    "from": "/opt/toolchain/x86_64-w64-mingw32/share/mingw32/COPYING",
+    "licence": "ZPL-2.1 (mingw-w64)",
+    "says": "Zope Public License (ZPL) Version 2.1"
+  },
+  "src/ffmpeg": {
+    "from": "src/ffmpeg/LICENSE.md",
+    "licence": "LGPL-2.1-or-later",
+    "says": "Most files in FFmpeg are under the GNU Lesser General Public License version 2.1"
+  },
+  "src/ffmpeg/libavcodec/jfdctfst.c": {
+    "from": "src/ffmpeg/libavcodec/jfdctfst.c",
+    "licence": "IJG",
+    "says": "This file is part of the Independent JPEG Group's software"
+  },
+  "src/ffmpeg/libavcodec/jfdctint_template.c": {
+    "from": "src/ffmpeg/libavcodec/jfdctint_template.c",
+    "licence": "IJG",
+    "says": "This file is part of the Independent JPEG Group's software"
+  },
+  "src/ffmpeg/libavcodec/jrevdct.c": {
+    "from": "src/ffmpeg/libavcodec/jrevdct.c",
+    "licence": "IJG",
+    "says": "This file is part of the Independent JPEG Group's software"
+  },
+  "src/x264": {
+    "from": "src/x264/x264.h",
+    "licence": "GPL-2.0-or-later",
+    "says": "(at your option) any later version."
+  },
+  "src/x265": {
+    "from": "src/x265/source/x265.h",
+    "licence": "GPL-2.0-or-later",
+    "says": "(at your option) any later version."
+  },
+  "src/zlib": {
+    "from": "src/zlib/LICENSE",
+    "licence": "Zlib",
+    "says": "provided 'as-is', without any express or implied warranty"
+  },
+  "work/ffmpeg": {
+    "from": "src/ffmpeg/LICENSE.md",
+    "licence": "LGPL-2.1-or-later",
+    "says": "Most files in FFmpeg are under the GNU Lesser General Public License version 2.1"
+  },
+  "work/ffprobe": {
+    "from": "src/ffmpeg/LICENSE.md",
+    "licence": "LGPL-2.1-or-later",
+    "says": "Most files in FFmpeg are under the GNU Lesser General Public License version 2.1"
+  },
+  "work/x264": {
+    "from": "src/x264/x264.h",
+    "licence": "GPL-2.0-or-later",
+    "says": "(at your option) any later version."
+  },
+  "work/x265": {
+    "from": "src/x265/source/x265.h",
+    "licence": "GPL-2.0-or-later",
+    "says": "(at your option) any later version."
+  },
+  "work/x265-10bit": {
+    "from": "src/x265/source/x265.h",
+    "licence": "GPL-2.0-or-later",
+    "says": "(at your option) any later version."
+  },
+  "work/zlib": {
+    "from": "src/zlib/LICENSE",
+    "licence": "Zlib",
+    "says": "provided 'as-is', without any express or implied warranty"
+  }
+}

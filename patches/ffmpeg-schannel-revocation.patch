@@ -1,0 +1,26 @@
+FFmpeg 9.1 checks certificates by default. With Windows' TLS that includes asking
+the certificate's revocation server. When that server can't be reached, or the
+certificate names none, the connection fails, and when it doesn't answer at all,
+Windows waits 30 seconds first, again in every process. Skip detection starts
+three and has 90 seconds. So only answers that Windows already has are used, and
+having none is no failure. Everything else is still checked.
+
+--- a/libavformat/tls_schannel.c
++++ b/libavformat/tls_schannel.c
+@@ -1162,8 +1162,15 @@
+ #endif
+     } else {
+         if (s->verify)
++            /* Modified for Anime DL on 2026-12-27: only the revocation answers that
++             * Windows already has are used. Asking a server that doesn't answer
++             * takes 30 seconds in every process. Not having an answer is no
++             * failure; a certificate that is known to be revoked still is. */
+             schannel_cred.dwFlags = SCH_CRED_AUTO_CRED_VALIDATION |
+-                                    SCH_CRED_REVOCATION_CHECK_CHAIN;
++                                    SCH_CRED_REVOCATION_CHECK_CHAIN |
++                                    SCH_CRED_REVOCATION_CHECK_CACHE_ONLY |
++                                    SCH_CRED_IGNORE_NO_REVOCATION_CHECK |
++                                    SCH_CRED_IGNORE_REVOCATION_OFFLINE;
+         else
+             schannel_cred.dwFlags = SCH_CRED_MANUAL_CRED_VALIDATION |
+                                     SCH_CRED_IGNORE_NO_REVOCATION_CHECK |

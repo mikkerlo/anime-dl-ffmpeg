@@ -1,0 +1,19 @@
+{
+  "version": "9.1-1",
+  "container": "ubuntu@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09",
+  "toolchain": {
+    "name": "llvm-mingw-20261215-ucrt-ubuntu-22.04-x86_64",
+    "url": "https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-ucrt-ubuntu-22.04-x86_64.tar.xz",
+    "sha256": "7f4e94c4c3a22644d55d161c15c3c0cb4aae2373a83af87e460bb8c0af7058be"
+  },
+  "maxBytes": { "ffmpeg.exe": 28000000, "ffprobe.exe": 8000000 },
+  "sources": [
+    { "name": "ffmpeg", "version": "n9.1", "url": "https://github.com/FFmpeg/FFmpeg", "commit": "74e4393595cf2b5857f0da925c4e0dd74ea306e5", "patches": ["ffmpeg-schannel-revocation.patch"] },
+    { "name": "x264", "version": "stable, 0.165", "url": "https://code.videolan.org/videolan/x264.git", "commit": "b35605ace3ddf7c1a5d67a2eb553f034aef41d55" },
+    { "name": "x265", "version": "4.2", "url": "https://bitbucket.org/multicoreware/x265_git.git", "commit": "e444744c03978c1fb4e037168967020cf2648427", "patches": ["x265-version.patch"] },
+    { "name": "nv-codec-headers", "version": "n12.0.16.1", "url": "https://github.com/FFmpeg/nv-codec-headers", "commit": "451da99614412a7f9526ef301a5ee0c7a6f9ad76" },
+    { "name": "amf", "version": "v1.5.3", "url": "https://github.com/GPUOpen-LibrariesAndSDKs/AMF", "commit": "57ee0cfb0e1a08d9041f77435653794c1b012be0", "only": ["/LICENSE.txt", "/amf/public/include/"] },
+    { "name": "libvpl", "version": "v2.18.0", "url": "https://github.com/intel/libvpl", "commit": "614c133fb0996eb3058af8ad297cbe7c8db01b31" },
+    { "name": "zlib", "version": "v1.4", "url": "https://github.com/madler/zlib", "commit": "99623ef7097352da7993ba614161fd6a311e046e" }
+  ]
+}
